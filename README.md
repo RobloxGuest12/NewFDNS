@@ -4,6 +4,18 @@ Modern theme for Afraid.org FreeDNS
 
 ### Installing NewFDNS
 Click the Button Below to Download NewFDNS Directly from Github
-<a href="https://github.com/RobloxGuest12/NewFDNS/raw/refs/heads/main/newfdns.user.css"><img src="https://openclipart.org/image/800px/201887" alt="Download1" width="500"></a>
+
+<p>
+  <a href="https://github.com/RobloxGuest12/NewFDNS/raw/refs/heads/main/newfdns.user.css">
+    <img src="https://openclipart.org/image/800px/201887" alt="Download1" width="250">
+  </a>
+</p>
+
 Or download it from Userstyles.world
-<a href="https://github.com/RobloxGuest12/NewFDNS/raw/refs/heads/main/newfdns.user.css"><img src="install-userstyles.world.png" alt="Download2" width="500"></a>
+
+<p>
+  <a href="https://userstyles.world">
+    <img src="install-userstyles.world.png" alt="Download2" width="250">
+  </a>
+</p>
+
