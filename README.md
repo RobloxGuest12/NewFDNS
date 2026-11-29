@@ -15,7 +15,7 @@ Or download it from Userstyles.world
 
 <p>
   <a href="https://userstyles.world">
-    <img src="install-userstyles.world.png" alt="Download2" width="250">
+    <img src="install-userstyles.world.png" alt="Download2" width="125">
   </a>
 </p>
 
