@@ -1,0 +1,246 @@
+
+/*
+ * NewFDNS v1.0
+ * Modern Dark Minimalist Theme for FreeDNS
+ * Accent: Blue
+ */
+
+/* ===== GLOBAL VARIABLES ===== */
+
+:root {
+    color-scheme: dark;
+
+    --bg: #080d17;
+    --surface: #101827;
+    --surface-2: #162237;
+    --surface-3: #1c2c44;
+
+    --border: #263750;
+
+    --text: #e6edf7;
+    --muted: #91a2ba;
+
+    --accent: #368bff;
+    --accent-hover: #65a5ff;
+    --accent-soft: rgba(54, 139, 255, .14);
+
+    --success: #35c98a;
+
+    --radius: 10px;
+}
+
+/* ===== PAGE ===== */
+
+html {
+    background: var(--bg) !important;
+}
+
+body {
+    background: var(--bg) !important;
+    color: var(--text) !important;
+
+    font-family:
+        Inter,
+        "Segoe UI",
+        Arial,
+        sans-serif !important;
+
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+
+    margin: 0 auto !important;
+    padding: 20px !important;
+}
+
+/* ===== TEXT ===== */
+
+h1, h2, h3, h4, h5 {
+    color: #f1f6ff !important;
+    font-weight: 650 !important;
+    letter-spacing: -.3px;
+}
+
+p, li, td, th, label {
+    color: var(--text);
+}
+
+small, .small {
+    color: var(--muted) !important;
+}
+
+/* ===== LINKS ===== */
+
+a {
+    color: var(--accent) !important;
+    text-decoration: none !important;
+    transition: color .15s ease;
+}
+
+a:hover {
+    color: var(--accent-hover) !important;
+    text-decoration: underline !important;
+}
+
+/* ===== NAVIGATION ===== */
+
+nav, header {
+    background: var(--surface) !important;
+    border-color: var(--border) !important;
+    border-radius: var(--radius);
+}
+
+hr {
+    border: 0 !important;
+    border-top: 1px solid var(--border) !important;
+    margin: 18px 0 !important;
+}
+
+/* ===== TABLES ===== */
+
+table {
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+
+    background: var(--surface) !important;
+    border: 1px solid var(--border) !important;
+
+    border-radius: var(--radius) !important;
+    overflow: hidden;
+}
+
+td, th {
+    background: transparent !important;
+    color: var(--text) !important;
+
+    padding: 10px 13px !important;
+    border-color: var(--border) !important;
+}
+
+th {
+    background: var(--surface-2) !important;
+    font-weight: 600 !important;
+}
+
+tr:hover td {
+    background: rgba(54, 139, 255, .045) !important;
+}
+
+/* ===== INPUTS ===== */
+
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    background: var(--surface-2) !important;
+    color: var(--text) !important;
+
+    border: 1px solid var(--border) !important;
+    border-radius: 7px !important;
+
+    padding: 9px 12px !important;
+    font: inherit !important;
+
+    outline: none !important;
+    transition: border-color .15s, box-shadow .15s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 0 3px var(--accent-soft) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #71839d !important;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--accent);
+}
+
+/* ===== BUTTONS ===== */
+
+button,
+input[type="submit"],
+input[type="button"],
+input[type="reset"] {
+    background: var(--accent) !important;
+    color: white !important;
+
+    border: 1px solid var(--accent) !important;
+    border-radius: 7px !important;
+
+    padding: 9px 16px !important;
+    font-weight: 600 !important;
+
+    cursor: pointer;
+    transition: background .15s, transform .15s;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background: #2474e5 !important;
+    transform: translateY(-1px);
+}
+
+/* ===== CODE / DNS RECORDS ===== */
+
+pre, code {
+    background: var(--surface-2) !important;
+    color: #8fc0ff !important;
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+pre {
+    padding: 12px !important;
+    overflow-x: auto;
+}
+
+/* ===== SELECTION ===== */
+
+::selection {
+    background: rgba(54, 139, 255, .35);
+    color: white;
+}
+
+/* ===== SCROLLBAR ===== */
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #30435e;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #46648c;
+}
+
+/* ===== IMAGES ===== */
+
+img {
+    max-width: 100%;
+}
+
+/* ===== LEGACY HTML CLEANUP ===== */
+
+font {
+    color: inherit !important;
+}
+
+[bgcolor] {
+    background-color: var(--surface) !important;
+}
+
