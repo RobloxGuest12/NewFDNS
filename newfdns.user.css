@@ -3,13 +3,17 @@
 ==UserStyle==
 @name           NewFDNS
 @namespace      github.com/RobloxGuest12/NewFDNS
-@version        1.0.0
+@version        1.1.0
 @description    Modern dark minimalist theme for Afraid.org FreeDNS
 @author         RobloxGuest12
 ==/UserStyle==
 */
 
-/* ===== GLOBAL VARIABLES ===== */
+@-moz-document domain("freedns.afraid.org") {
+
+/* =========================================
+   NewFDNS — GLOBAL VARIABLES
+   ========================================= */
 
 :root {
     color-scheme: dark;
@@ -26,39 +30,36 @@
 
     --accent: #368bff;
     --accent-hover: #65a5ff;
-    --accent-soft: rgba(54, 139, 255, .14);
+    --accent-soft: rgba(54,139,255,.14);
 
     --success: #35c98a;
+    --danger: #ff647c;
 
     --radius: 10px;
 }
 
-/* ===== PAGE ===== */
+/* =========================================
+   PAGE
+   ========================================= */
 
-html {
-    background: var(--bg) !important;
-}
-
+html,
 body {
     background: var(--bg) !important;
     color: var(--text) !important;
-
-    font-family:
-        Inter,
-        "Segoe UI",
-        Arial,
-        sans-serif !important;
-
-    font-size: 14px !important;
-    line-height: 1.6 !important;
-
-    margin: 0 auto !important;
-    padding: 20px !important;
 }
 
-/* ===== TEXT ===== */
+body {
+    font-family: Inter, "Segoe UI", Arial, sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    padding: 16px !important;
+}
 
-h1, h2, h3, h4, h5 {
+/* =========================================
+   TYPOGRAPHY
+   ========================================= */
+
+h1, h2, h3, h4, h5, h6 {
     color: #f1f6ff !important;
     font-weight: 650 !important;
     letter-spacing: -.3px;
@@ -68,11 +69,17 @@ p, li, td, th, label {
     color: var(--text);
 }
 
-small, .small {
+small {
     color: var(--muted) !important;
 }
 
-/* ===== LINKS ===== */
+strong, b {
+    color: #f1f6ff;
+}
+
+/* =========================================
+   LINKS
+   ========================================= */
 
 a {
     color: var(--accent) !important;
@@ -85,7 +92,9 @@ a:hover {
     text-decoration: underline !important;
 }
 
-/* ===== NAVIGATION ===== */
+/* =========================================
+   NAVIGATION
+   ========================================= */
 
 nav, header {
     background: var(--surface) !important;
@@ -99,14 +108,17 @@ hr {
     margin: 18px 0 !important;
 }
 
-/* ===== TABLES ===== */
+/* =========================================
+   TABLES
+   ========================================= */
 
 table {
+    background: var(--surface) !important;
+    color: var(--text) !important;
+
+    border: 1px solid var(--border) !important;
     border-collapse: separate !important;
     border-spacing: 0 !important;
-
-    background: var(--surface) !important;
-    border: 1px solid var(--border) !important;
 
     border-radius: var(--radius) !important;
     overflow: hidden;
@@ -126,10 +138,12 @@ th {
 }
 
 tr:hover td {
-    background: rgba(54, 139, 255, .045) !important;
+    background: rgba(54,139,255,.045) !important;
 }
 
-/* ===== INPUTS ===== */
+/* =========================================
+   INPUTS
+   ========================================= */
 
 input:not([type="checkbox"]):not([type="radio"]),
 select,
@@ -141,7 +155,8 @@ textarea {
     border-radius: 7px !important;
 
     padding: 9px 12px !important;
-    font: inherit !important;
+    font-family: inherit !important;
+    font-size: 14px !important;
 
     outline: none !important;
     transition: border-color .15s, box-shadow .15s;
@@ -164,19 +179,23 @@ input[type="radio"] {
     accent-color: var(--accent);
 }
 
-/* ===== BUTTONS ===== */
+/* =========================================
+   BUTTONS
+   ========================================= */
 
 button,
 input[type="submit"],
 input[type="button"],
 input[type="reset"] {
     background: var(--accent) !important;
-    color: white !important;
+    color: #ffffff !important;
 
     border: 1px solid var(--accent) !important;
     border-radius: 7px !important;
 
     padding: 9px 16px !important;
+    font-family: inherit !important;
+    font-size: 14px !important;
     font-weight: 600 !important;
 
     cursor: pointer;
@@ -190,7 +209,9 @@ input[type="button"]:hover {
     transform: translateY(-1px);
 }
 
-/* ===== CODE / DNS RECORDS ===== */
+/* =========================================
+   CODE AND PRE
+   ========================================= */
 
 pre, code {
     background: var(--surface-2) !important;
@@ -205,14 +226,18 @@ pre {
     overflow-x: auto;
 }
 
-/* ===== SELECTION ===== */
+/* =========================================
+   SELECTION
+   ========================================= */
 
 ::selection {
-    background: rgba(54, 139, 255, .35);
+    background: rgba(54,139,255,.35);
     color: white;
 }
 
-/* ===== SCROLLBAR ===== */
+/* =========================================
+   SCROLLBARS
+   ========================================= */
 
 ::-webkit-scrollbar {
     width: 10px;
@@ -232,13 +257,9 @@ pre {
     background: #46648c;
 }
 
-/* ===== IMAGES ===== */
-
-img {
-    max-width: 100%;
-}
-
-/* ===== LEGACY HTML CLEANUP ===== */
+/* =========================================
+   LEGACY HTML COMPATIBILITY
+   ========================================= */
 
 font {
     color: inherit !important;
@@ -248,3 +269,16 @@ font {
     background-color: var(--surface) !important;
 }
 
+/* =========================================
+   IMAGES
+   ========================================= */
+
+img {
+    max-width: 100%;
+}
+
+/* =========================================
+   END OF NewFDNS
+   ========================================= */
+
+}
