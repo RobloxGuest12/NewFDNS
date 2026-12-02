@@ -14,7 +14,7 @@ Click the Button Below to Download NewFDNS Directly from Github
 Or download it from Userstyles.world
 
 <p>
-  <a href="https://userstyles.world">
+  <a href="https://userstyles.world/style/31786/newfdns">
     <img src="install-userstyles.world.png" alt="Download2" width="125">
   </a>
 </p>
